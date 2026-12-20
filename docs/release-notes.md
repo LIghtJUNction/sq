@@ -1,3 +1,11 @@
+sq 0.1.2: security and release verification update.
+
+- Update Tokio to 1.54.2.
+- Gate binary and SDK publication on the existing full offline verification suite.
+- Python SDK API and package version remain 0.1.1.
+
+Previous release details:
+
 sq 0.1.1: the first complete binary release, with Python SDK 0.1.1.
 
 This release supersedes the initial 0.1.0 build. The user service keeps
