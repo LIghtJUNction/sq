@@ -44,3 +44,6 @@ Publication references:
 - [Python SDK 0.1.1 on PyPI](https://pypi.org/project/sq-system-one/0.1.1/)
 - [AUR sq-system-one-bin](https://aur.archlinux.org/packages/sq-system-one-bin),
   pushed commit `8390fa5a74fb9cb63b3c2bc40315487c69379a4d`.
+
+The `Cargo.toml` Tokio minimum is 1.54.2, consistent with the patched lockfile.
+The read-only CI workflow runs the same offline verification on source and dependency changes before a release.
