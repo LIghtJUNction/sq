@@ -17,6 +17,12 @@ Rust 编写的命令行工具，原生使用 `/v1/systemone`，支持 Jev、Drex
 Arch Linux 安装包：[sq-system-one-bin](https://aur.archlinux.org/packages/sq-system-one-bin)。
 
 ```sh
+yay -S sq-system-one-bin
+```
+
+也可用 `paru -S sq-system-one-bin`。
+
+```sh
 export TYPESAFE_API_KEY='你的密钥'
 printf '%s\n' '磁盘已满' '服务恢复' | sq --choice 'normal,warning,critical' | jq '.choice'
 
